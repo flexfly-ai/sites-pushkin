@@ -34,8 +34,8 @@
       --surface-2: #1a1a1a;
       --text: #f0ede8;
       --muted: #888880;
-      --gold: #c9a84c;
-      --gold-light: #e8c97a;
+      --gold: #a83232;
+      --gold-light: #c9453a;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -61,7 +61,7 @@
       background: rgba(10,10,10,0.92);
       backdrop-filter: blur(16px);
       padding: 1rem 2.5rem;
-      border-bottom: 1px solid rgba(201,168,76,0.15);
+      border-bottom: 1px solid rgba(168,50,50,0.15);
     }
     .nav-logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; letter-spacing: 0.15em; color: var(--gold); }
     .nav-links a { color: var(--text); text-decoration: none; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; transition: color 0.2s; margin-left: 2.5rem; }
@@ -129,12 +129,12 @@
       font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase;
       font-weight: 500; text-decoration: none;
       transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
-      box-shadow: 0 0 0 0 rgba(201,168,76,0);
+      box-shadow: 0 0 0 0 rgba(168,50,50,0);
     }
     .btn-gold:hover {
       background: var(--gold-light);
       transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(201,168,76,0.25);
+      box-shadow: 0 8px 30px rgba(168,50,50,0.25);
     }
     .scroll-hint {
       position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
@@ -176,7 +176,7 @@
     .about-img-wrap::before {
       content: ''; position: absolute;
       top: -16px; left: -16px; right: 16px; bottom: 16px;
-      border: 1px solid rgba(201,168,76,0.3); border-radius: 4px; z-index: -1;
+      border: 1px solid rgba(168,50,50,0.3); border-radius: 4px; z-index: -1;
     }
     .divider-line { display: flex; align-items: center; gap: 1rem; margin: 2rem 0; }
     .divider-line .line { width: 3rem; height: 1px; background: var(--gold); }
@@ -193,7 +193,7 @@
       padding: 2.8rem; border-radius: 8px;
       transition: border-color 0.3s, transform 0.3s;
     }
-    .service-card:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-4px); }
+    .service-card:hover { border-color: rgba(168,50,50,0.4); transform: translateY(-4px); }
     .service-icon { color: var(--gold); width: 2.5rem; height: 2.5rem; margin-bottom: 1.5rem; }
 
     /* Gallery */
@@ -366,6 +366,7 @@
         <span class="section-label">What We Offer</span>
         <h2 class="section-title">Our <span class="gold">Offerings</span></h2>
         <p style="color: var(--muted); max-width: 500px; margin: 0 auto;">A wide variety of premium flavors, carefully curated drinks, and a welcoming atmosphere.</p>
+        <a href="https://www.pushkinlounge.com/menu" target="_blank" class="btn-gold" style="margin-top:2rem;display:inline-block;">View Full Menu</a>
       </div>
       <div class="services-grid">
         <div class="service-card">
